@@ -23,9 +23,9 @@ I care about small, reproducible bug reports, regression tests, and patches that
 
 ### CVEs
 
-- **CVE-2026-139134** — Linux kernel MCTP: SKB memory leak
-- **CVE-2026-139166** — Linux kernel Devlink: snapshot ID reference-count leak
-- **CVE-2026-139257** — Linux kernel NTFS: NULL pointer dereference
+- **[CVE-2026-139134](https://www.cve.org/CVERecord?id=CVE-2026-139134)** — Linux kernel MCTP: SKB memory leak
+- **[CVE-2026-139166](https://www.cve.org/CVERecord?id=CVE-2026-139166)** — Linux kernel Devlink: snapshot ID reference-count leak
+- **[CVE-2026-139257](https://www.cve.org/CVERecord?id=CVE-2026-139257)** — Linux kernel NTFS: NULL pointer dereference
 
 ### Selected public projects
 
