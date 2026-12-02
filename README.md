@@ -21,6 +21,12 @@ I contribute bug reports and patches to upstream systems projects:
 
 I care about small, reproducible bug reports, regression tests, and patches that preserve expected system behavior.
 
+### CVEs
+
+- **CVE-2026-139134** — Linux kernel MCTP: SKB memory leak
+- **CVE-2026-139166** — Linux kernel Devlink: snapshot ID reference-count leak
+- **CVE-2026-139257** — Linux kernel NTFS: NULL pointer dereference
+
 ### Selected public projects
 
 - **[web3scan](https://github.com/1sh1ro/web3scan)** — an AI-assisted smart-contract vulnerability scanning tool.
